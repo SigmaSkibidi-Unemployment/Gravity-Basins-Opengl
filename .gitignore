@@ -1,0 +1,20 @@
+# Visual Studio cache
+.vs/
+
+# Build output
+x64/
+Debug/
+Release/
+
+# User-specific VS files
+*.vcxproj.user
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.obj
+
+# OS junk
+Thumbs.db
+.DS_Store
