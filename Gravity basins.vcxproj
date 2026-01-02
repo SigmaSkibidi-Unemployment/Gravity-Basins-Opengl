@@ -139,6 +139,7 @@
     <ClInclude Include="Shader.h" />
   </ItemGroup>
   <ItemGroup>
+    <None Include=".gitignore" />
     <None Include="Display.frag" />
     <None Include="Display.vert" />
   </ItemGroup>

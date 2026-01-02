@@ -8,14 +8,6 @@
 
 void framebuffer_size_callback(GLFWwindow*,int, int);
 
-
-//sphere
-struct Sphere {
-	glm::vec2 pos{};
-	glm::vec3 color{};
-	float gravity{};
-};
-
 //quad for texture display
 unsigned int stride_verts = 3;
 float g_vertices[] = {
@@ -32,8 +24,8 @@ float g_vertices[] = {
 //constants
 
 float g_deltaT{ 0.015 };
-int g_WIDTH{ 800 };
-int g_HEIGHT{ 600 };
+int g_WIDTH{ 1920 };
+int g_HEIGHT{ 995 };
 
 
 int main() {

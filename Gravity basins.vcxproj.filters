@@ -49,5 +49,6 @@
     <None Include="Display.frag">
       <Filter>Shaders</Filter>
     </None>
+    <None Include=".gitignore" />
   </ItemGroup>
 </Project>
